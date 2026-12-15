@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+
+/* Doomsday design tokens — see CLAUDE.md "Design system". Standard system font, no motion. */
+@theme {
+  --color-night: #060d09;
+  --color-night-2: #0b1711;
+  --color-cloak: #123526;
+  --color-cloak-2: #1b4a35;
+  --color-iron: #8f9893;
+  --color-iron-dim: #5d6661;
+  --color-parchment: #e4dfcf;
+  --color-brass: #b4925a;
+  --color-brass-dim: #6e5a39;
+  --color-eldritch: #3cf59a;
+  --color-ember: #c4553f;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-night);
+    color: var(--color-parchment);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.55;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+  }
+
+  ::selection {
+    background: var(--color-cloak-2);
+    color: var(--color-parchment);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-eldritch);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  /* no animation anywhere */
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

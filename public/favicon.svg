@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Doomsday</title>
+  <defs>
+    <linearGradient id="iron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6ccc8"/>
+      <stop offset="0.45" stop-color="#8f9893"/>
+      <stop offset="1" stop-color="#46504b"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f5a40"/>
+      <stop offset="1" stop-color="#0b1711"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#060d09"/>
+  <path d="M32 3.5C45 8.5 53.5 19.5 55 34.5C56 44 57.5 52 61 60H3C6.5 52 8 44 9 34.5C10.5 19.5 19 8.5 32 3.5Z" fill="url(#hood)" stroke="#b4925a" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M32 11C41.5 15 47 23.5 48 34.5C48.3 42.5 45.5 50 39.5 55.6L32 59.5L24.5 55.6C18.5 50 15.7 42.5 16 34.5C17 23.5 22.5 15 32 11Z" fill="#060d09"/>
+  <path d="M19 21.5Q32 17 45 21.5L46 34Q45 45 38.8 51L32 56L25.2 51Q19 45 18 34Z" fill="url(#iron)"/>
+  <path d="M19 27.4Q32 23.6 45 27.4M32 19V43" fill="none" stroke="#262c29" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M26.5 45.6H37.5" stroke="#060d09" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#3cf59a">
+    <path d="M21.6 30.1L30.4 31.6L29.8 34.2L22.2 32.9Z"/>
+    <path d="M42.4 30.1L33.6 31.6L34.2 34.2L41.8 32.9Z"/>
+  </g>
+</svg>
